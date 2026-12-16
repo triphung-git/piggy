@@ -120,14 +120,21 @@ class DDragonLoader:
         self._load_all()
 
     def _load_json_data(self, filename: str) -> dict:
-        file_path = self.lang_dir / filename
-        if not file_path.exists():
-            # Thử tìm ở en_US nếu file ở vi_VN không có
-            fallback_path = DDRAGON_DATA_DIR / "en_US" / filename
-            if fallback_path.exists():
-                file_path = fallback_path
-            else:
-                return {}
+        candidates = (
+            [filename] if filename.startswith("tft-") else [f"tft-{filename}", filename]
+        )
+        file_path = None
+        for lang_base in (self.lang_dir, DDRAGON_DATA_DIR / "en_US"):
+            for candidate in candidates:
+                p = lang_base / candidate
+                if p.exists():
+                    file_path = p
+                    break
+            if file_path is not None:
+                break
+
+        if file_path is None:
+            return {}
 
         try:
             with open(file_path, encoding="utf-8") as f:
@@ -219,8 +226,8 @@ class DDragonLoader:
         """Tạo tên hiển thị dễ đọc nếu không tìm thấy trong DDragon."""
         parts = raw_id.split("/")[-1]
         known_prefixes = (
-            "TFT_Item_", "TFT_Consumable_", "TFT18_", "TFT17_", "TFT16_",
-            "TFT15_", "TFT14_", "TFT13_", "TFT12_", "DA_18_", "DA_",
+            "TFT_Item_", "TFT_Consumable_", "TFT19_", "TFT18_", "TFT17_", "TFT16_",
+            "TFT15_", "TFT14_", "TFT13_", "TFT12_", "DA_19_", "DA_18_", "DA_",
         )
         for prefix in known_prefixes:
             if parts.startswith(prefix):

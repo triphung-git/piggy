@@ -6,6 +6,14 @@ This document list all patchs from previous sets added to this repository. For p
 ## List of all patchs added from previous sets
 The date in front of each patch represents the date when the patch was pushed to this repository, not the date when it was released by Riot Games. Here's a list of all patchs included in this repository so far (current set excluded) :
 
+- (November 17th, 2026) 18.7
+- (November 4th, 2026) 18.6
+- (October 21st, 2026) 18.5
+- (October 7th, 2026) 18.4
+- (September 24th, 2026) 18.3
+- (September 9th, 2026) 18.2
+- (August 25th, 2026) 18.1 - Set 17 (Enchanted Wilds)
+
 - (July 28th, 2026) 17.8
 - (July 15th, 2026) 17.7
 - (June 23rd, 2026) 17.6

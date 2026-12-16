@@ -90,3 +90,18 @@ def test_export_summary_to_csv(tmp_path):
     assert "Match ID" in content
     assert "VN2_FAKE_MATCH_001" in content
     assert "Thứ Hạng (Top)" in content
+
+
+def test_ddragon_loader_set18_patch19_entries():
+    """Kiem tra DDragonLoader nap dung du lieu Set 18 (tft-*.json, patch 19.x)."""
+    loader = DDragonLoader(language="vi_VN")
+    assert loader.get_champion_name("DA_19_Ahri") == "Ahri"
+    assert loader.get_champion_cost("DA_19_Ahri") == 4
+    assert loader.get_champion_image("DA_19_Ahri") == "DA_19_Ahri_Splash.png"
+    assert loader.get_item_name("DA_AdaptiveHelm") == "Mũ Thích Nghi"
+    assert loader.get_item_image("DA_AdaptiveHelm") == "DA_AdaptiveHelm.png"
+    assert loader.get_trait_name("DA_Arcanist19") == "Pháp Sư"
+    assert loader.get_trait_image("DA_Arcanist19") == "DA_Arcanist19.png"
+    assert loader.get_augment_image("DA_19_AimHigh") == "DA_19_AimHigh.png"
+    assert loader.get_tactician_image(1) == "1.png"
+

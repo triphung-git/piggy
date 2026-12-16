@@ -6,9 +6,5 @@
   "background_image": "assets/background.png",
   "font_family": "League Spartan",
   "player_avatars": {},
-  "custom_augments": [
-    "QuestForTheSeven_II.png",
-    "AnimaCommander_II.png",
-    "ThreeThrees_II.png"
-  ]
+  "custom_augments": []
 }

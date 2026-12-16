@@ -22,7 +22,8 @@ This list contains patchs from actual set. For all previous patchs of all previo
 
 The date in front of each patch represents the date when the patch was pushed to this repository, not the date when it was released by Riot Games. Corresponding sets releases will be explicitly written next to the patch number. Here's a list of all patchs of current sets included in this repository :
 
-- (August 25th, 2026) 18.1 - Set 17 (Enchanted Wilds)
+- (December 16th, 2026) 19.2
+- (December 2nd, 2026) 19.1 - Set 18 (Prismatic Tour)
 
 ## Missing patchs for the current set
 There is currently no missing patch for the current set.
@@ -42,3 +43,7 @@ There is also some differences between official _Data Dragon_ files and the temp
 - In `items.json`, `isElusive` and `isRadiant` doesn't exists.
 
 Sets 6 and 7 have been recreated, but their corresponding mid-sets will not be available in this repository.
+
+## Note about emotes
+
+TFT emotes are included as images in this repository. There is also data files, in JSON, which includes information about these emotes. You can find these localized files inside [_League of Legends' Data Dragon repository_](https://github.com/noxelisdev/LoL_DDragon), inside `latest/data/[lang_code]` folder.

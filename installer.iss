@@ -42,7 +42,6 @@ Source: "TFT_DDragon\data\*"; DestDir: "{app}\TFT_DDragon\data"; Flags: ignoreve
 Source: "TFT_DDragon\img\champion\*"; DestDir: "{app}\TFT_DDragon\img\champion"; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "TFT_DDragon\img\item\*"; DestDir: "{app}\TFT_DDragon\img\item"; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "TFT_DDragon\img\augment\*"; DestDir: "{app}\TFT_DDragon\img\augment"; Flags: ignoreversion recursesubdirs createallsubdirs
-Source: "TFT_DDragon\img\region-portal\*"; DestDir: "{app}\TFT_DDragon\img\region-portal"; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "TFT_DDragon\img\trait\*"; DestDir: "{app}\TFT_DDragon\img\trait"; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "TFT_DDragon\img\tactician\*"; DestDir: "{app}\TFT_DDragon\img\tactician"; Flags: ignoreversion recursesubdirs createallsubdirs
 

@@ -41,13 +41,15 @@ Pop-Location
 Write-Host "`n[3/5] Đang đóng gói file thực thi .EXE bằng PyInstaller..." -ForegroundColor Cyan
 & $pythonExe -m PyInstaller --clean -y studio.spec
 
-# 5. Sao chép cấu hình
-Write-Host "`n[4/5] Sao chép file cấu hình và thư mục output..." -ForegroundColor Cyan
+# 5. Sao chép cấu hình và dữ liệu TFT_DDragon
+Write-Host "`n[4/5] Sao chép file cấu hình, TFT_DDragon và thư mục output..." -ForegroundColor Cyan
 Copy-Item "overlay_config.json" "dist\TFT_PostMatch_Studio\" -Force
 Copy-Item ".env.example" "dist\TFT_PostMatch_Studio\.env" -Force
 if (Test-Path ".env") {
     Copy-Item ".env" "dist\TFT_PostMatch_Studio\.env" -Force
 }
+robocopy "TFT_DDragon" "dist\TFT_PostMatch_Studio\TFT_DDragon" /MIR /XD .git /NFL /NDL /NJH /NJS /NC /NS /NP | Out-Null
+if ($LASTEXITCODE -ge 8) { throw "Failed to copy TFT_DDragon ($LASTEXITCODE)" }
 New-Item -ItemType Directory -Force -Path "dist\TFT_PostMatch_Studio\output" | Out-Null
 
 # 6. Kiểm tra Inno Setup

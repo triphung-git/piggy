@@ -109,6 +109,8 @@ def find_avatar_url(player_name: str, display_name: str, companion_img: str, con
 
     # Fallback nếu không có gì: Tìm một linh thú có sẵn
     default_tacticians = [
+        "1.png",
+        "100001.png",
         "Tooltip_ChibiKatarina_Base_Classic_Tier1.png",
         "Tooltip_PenguFeatherknight_Base_Tier1.png",
     ]
